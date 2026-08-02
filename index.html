@@ -1,20 +1,44 @@
 <!DOCTYPE html>
 <html lang="cs">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Vladimír Maňásek – Tradiční Čínská Medicína - test</title>
-  <meta name="description" content="Vladimír Maňásek – terapeut tradiční čínské medicíny. Prostor kde najdeme společně cestu k řešení vašich obtíží."/>
+  <meta name="description" content="Vladimír Maňásek – terapeut tradiční čínské medicíny. Prostor kde najdeme společně cestu k řešení vašich obtíží.">
+  <meta name="theme-color" content="#3d5a45">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Vladimír Maňásek – Tradiční Čínská Medicína">
+  <meta property="og:description" content="Terapeut tradiční čínské medicíny. Prostor kde najdeme společně cestu k řešení vašich obtíží.">
+  <meta property="og:locale" content="cs_CZ">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Vladimír Maňásek – Tradiční Čínská Medicína">
+  <meta name="twitter:description" content="Terapeut tradiční čínské medicíny. Prostor kde najdeme společně cestu k řešení vašich obtíží.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=IM+Fell+English:ital@0;1&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
-
 </head>
 <body>
 
-<nav id="main-nav">
+<a href="#main-content" class="skip-link">Přejít na obsah</a>
+
+<!-- SVG SYMBOL DEFINITIONS -->
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none;" aria-hidden="true">
+  <symbol id="ornament" viewBox="0 0 48 48" fill="none">
+    <path d="M2 46V2H46" stroke="#3d5a45" stroke-width="2.5"/>
+    <path d="M2 14H14V2" stroke="#3d5a45" stroke-width="1.5"/>
+  </symbol>
+</svg>
+
+<nav id="main-nav" aria-label="Hlavní navigace">
   <a href="#hero" class="nav-logo">Vladimír <span>Maňásek</span></a>
+  <input type="checkbox" id="nav-toggle" class="nav-toggle-checkbox" aria-hidden="true">
+  <label for="nav-toggle" class="nav-toggle" aria-label="Otevřít/zavřít navigaci">
+    <span></span>
+    <span></span>
+    <span></span>
+  </label>
   <ul class="nav-links">
     <li><a href="#about">O mně</a></li>
     <li><a href="#tcm">TCM</a></li>
@@ -25,12 +49,14 @@
   </ul>
 </nav>
 
+<main id="main-content">
+
 <!-- HERO -->
 <section id="hero">
-  <div class="corner-ornament corner-tl"><svg viewBox="0 0 48 48" fill="none"><path d="M2 46V2H46" stroke="#3d5a45" stroke-width="2.5"/><path d="M2 14H14V2" stroke="#3d5a45" stroke-width="1.5"/></svg></div>
-  <div class="corner-ornament corner-tr"><svg viewBox="0 0 48 48" fill="none"><path d="M2 46V2H46" stroke="#3d5a45" stroke-width="2.5"/><path d="M2 14H14V2" stroke="#3d5a45" stroke-width="1.5"/></svg></div>
-  <div class="corner-ornament corner-bl"><svg viewBox="0 0 48 48" fill="none"><path d="M2 46V2H46" stroke="#3d5a45" stroke-width="2.5"/><path d="M2 14H14V2" stroke="#3d5a45" stroke-width="1.5"/></svg></div>
-  <div class="corner-ornament corner-br"><svg viewBox="0 0 48 48" fill="none"><path d="M2 46V2H46" stroke="#3d5a45" stroke-width="2.5"/><path d="M2 14H14V2" stroke="#3d5a45" stroke-width="1.5"/></svg></div>
+  <div class="corner-ornament corner-tl" aria-hidden="true"><svg><use href="#ornament"/></svg></div>
+  <div class="corner-ornament corner-tr" aria-hidden="true"><svg><use href="#ornament"/></svg></div>
+  <div class="corner-ornament corner-bl" aria-hidden="true"><svg><use href="#ornament"/></svg></div>
+  <div class="corner-ornament corner-br" aria-hidden="true"><svg><use href="#ornament"/></svg></div>
   <h1 class="hero-name">Vladimír Maňásek</h1>
   <p class="hero-subtitle">Tradiční Čínská Medicína</p>
   <div class="hero-divider">
@@ -44,10 +70,10 @@
 <!-- ABOUT -->
 <section id="about" class="section-light">
   <div class="framed">
-    <div class="corner-ornament corner-tl" style="width:36px;height:36px;"><svg viewBox="0 0 48 48" fill="none"><path d="M2 46V2H46" stroke="#3d5a45" stroke-width="2"/><path d="M2 14H14V2" stroke="#3d5a45" stroke-width="1"/></svg></div>
-    <div class="corner-ornament corner-tr" style="width:36px;height:36px;"><svg viewBox="0 0 48 48" fill="none"><path d="M2 46V2H46" stroke="#3d5a45" stroke-width="2"/><path d="M2 14H14V2" stroke="#3d5a45" stroke-width="1"/></svg></div>
-    <div class="corner-ornament corner-bl" style="width:36px;height:36px;"><svg viewBox="0 0 48 48" fill="none"><path d="M2 46V2H46" stroke="#3d5a45" stroke-width="2"/><path d="M2 14H14V2" stroke="#3d5a45" stroke-width="1"/></svg></div>
-    <div class="corner-ornament corner-br" style="width:36px;height:36px;"><svg viewBox="0 0 48 48" fill="none"><path d="M2 46V2H46" stroke="#3d5a45" stroke-width="2"/><path d="M2 14H14V2" stroke="#3d5a45" stroke-width="1"/></svg></div>
+    <div class="corner-ornament corner-tl" aria-hidden="true"><svg><use href="#ornament"/></svg></div>
+    <div class="corner-ornament corner-tr" aria-hidden="true"><svg><use href="#ornament"/></svg></div>
+    <div class="corner-ornament corner-bl" aria-hidden="true"><svg><use href="#ornament"/></svg></div>
+    <div class="corner-ornament corner-br" aria-hidden="true"><svg><use href="#ornament"/></svg></div>
     <h2 class="section-label">Terapeut Tradiční Čínské Medicíny</h2>
     <p class="section-text">
       Pomáhat lidem na cestě ke zdraví je moje poslání – a k tradiční čínské medicíně jsem se dostal přirozeně,
@@ -61,7 +87,7 @@
 </section>
 
 <!-- TCM -->
-<div id="tcm" class="section-green">
+<section id="tcm" class="section-green">
   <div class="inner-wrap">
     <h2 class="section-label">O Tradiční Čínské Medicíně</h2>
     <p class="section-text">
@@ -71,10 +97,10 @@
       regenerační schopnosti těla a dosáhnout dlouhodobé stability zdravotního stavu.
     </p>
   </div>
-</div>
+</section>
 
 <!-- JIN FANG -->
-<div class="section-green">
+<section class="section-green">
   <div class="inner-wrap" id="jinfang">
     <h2 class="section-label">Jin Fang</h2>
     <p class="section-text">
@@ -86,10 +112,10 @@
       diagnózy. Pacient tak není léčen podle názvu nemoci, ale podle toho, jak se nemoc projevuje právě v jeho těle.
     </p>
   </div>
-</div>
+</section>
 
 <!-- SERVICES -->
-<div id="services" class="section-greenwash">
+<section id="services" class="section-greenwash">
   <div class="inner-wrap">
     <h2 class="section-label">S čím pracuji</h2>
     <div class="services-grid">
@@ -111,11 +137,11 @@
       </div>
     </div>
   </div>
-</div>
+</section>
 
 <!-- CONDITIONS -->
-<div id="conditions" class="section-green">
-  <div class="inner-wrap" style="text-align:center;">
+<section id="conditions" class="section-green">
+  <div class="inner-wrap text-center">
     <h2 class="section-label">Co se dá řešit Tradiční Čínskou medicínou</h2>
     <div class="conditions-cols">
       <div class="conditions-col">
@@ -142,17 +168,17 @@
       </div>
     </div>
   </div>
-</div>
+</section>
 
 <!-- ORDINACE -->
-<div id="ordinace" class="section-greenwash">
-  <div class="inner-wrap" style="text-align:center;">
+<section id="ordinace" class="section-greenwash">
+  <div class="inner-wrap text-center">
     <h2 class="section-label">Prostor ordinace</h2>
-    <p class="section-text" style="text-align:center;">
+    <p class="section-text text-center">
       Ordinace se nachází v klidném prostředí, které podporuje relaxaci a léčebný proces. Přesnou adresu naleznete níže v sekci kontakt.
     </p>
   </div>
-</div>
+</section>
 
 <!-- PRICING -->
 <section id="pricing" class="section-light">
@@ -160,24 +186,24 @@
   <div class="pricing-box">
     <p class="pricing-label">Všechny terapie jsou oceněny stejně a to</p>
     <div class="pricing-amount">1 000 Kč / h</div>
-    <hr style="border:none; border-top:1px solid var(--green-pale); margin: 20px 0;">
+    <hr class="pricing-divider">
     <p class="pricing-note">Vstupní vyšetření obvykle trvá hodinu a půl</p>
     <p class="pricing-note">Následné kontroly a terapie trvají 30–60 min podle dohody</p>
   </div>
 </section>
 
 <!-- CONTACT -->
-<div id="contact">
+<section id="contact">
   <div class="inner">
     <h2 class="section-label">Kontaktujte mě</h2>
     <div class="contact-info">
       <div class="contact-row">
         <span class="label">Tel</span>
-        <a href="tel:734542612" style="color:inherit; text-decoration:none;">734 542 612</a>
+        <a href="tel:734542612" class="contact-link">734 542 612</a>
       </div>
       <div class="contact-row">
         <span class="label">Mail</span>
-        <a href="/cdn-cgi/l/email-protection#1d707c737c6e7876697e705d7a707c7471337e7270" style="color:inherit; text-decoration:none;"><span class="__cf_email__" data-cfemail="2c414d424d5f4947584f416c4b414d4540024f4341">[email&#160;protected]</span></a>
+        <a href="/cdn-cgi/l/email-protection#1d707c737c6e7876697e705d7a707c7471337e7270" class="contact-link"><span class="__cf_email__" data-cfemail="2c414d424d5f4947584f416c4b414d4540024f4341">[email&#160;protected]</span></a>
       </div>
       <div class="contact-row">
         <span class="label">Adresa</span>
@@ -186,9 +212,12 @@
     </div>
     <a href="/cdn-cgi/l/email-protection#462b27282735232d32252b06212b272f2a6825292b" class="btn-primary">Objednat se online</a>
   </div>
-</div>
+</section>
+
+</main>
 
 <footer>
   &copy; 2025 Vladimír Maňásek &nbsp;·&nbsp; Tradiční Čínská Medicína
 </footer>
-</body></html>
+</body>
+</html>
