@@ -1,0 +1,43 @@
+# Cline Rules – Vladimír Maňásek (TCM web)
+
+## O projektu
+- Statický single-page web: čisté HTML + CSS, bez JavaScriptu, bez build nástrojů.
+- Obsah je v češtině s diakritikou.
+- Soubory v projektu: `index.html` (struktura + obsah), `style.css` (veškeré styly), `favicon.svg` (ikona).
+
+## Přísná pravidla
+- Nikdy nepoužívej terminál – nespouštěj žádné příkazy.
+- Nikdy nevytvářej nové soubory – upravuj pouze existující `index.html` a `style.css`.
+- Neopouštěj složku projektu.
+- Nepřidávej frameworky, knihovny, npm, `package.json` ani žádné závislosti.
+- Web je funkční – nepřepisuj celé soubory, dělej jen cílené změny.
+- Neměň ID sekcí (`hero`, `about`, `tcm`, `services`, `conditions`, `pricing`, `contact`) – slouží jako kotvy pro navigaci.
+
+## Design systém
+- Barvy: vždy používej CSS proměnné z `:root` ve `style.css` (`--green`, `--cream`, `--gold`, `--ink`, `--text` atd.). Nepřidávej barvy mimo paletu.
+- Fonty: `'Cormorant Garamond'` (běžný text), `'IM Fell English'` (nadpisy, logo, ceny). Načítané z Google Fonts – neměň.
+- Tři typy sekcí: `.section-light` (krémové pozadí), `.section-green` (zelené pozadí), `.section-greenwash` (světle zelené).
+- Nadpisy sekcí: třída `.section-label` (s automatickým podtrhnutím).
+- Opakující se komponenty: `.service-card` (karta služby), `.pricing-box` (cena), `.btn-primary` (tlačítko), `.framed` (rámeček s ornamenty).
+
+## Responsivita (prioritní – web musí fungovat na mobilu i desktopu)
+- Hlavní breakpoint: `640px` (mobil). Veškeré mobilní styly patří do `@media (max-width: 640px)`.
+- Hamburger menu je řešeno čistě přes CSS checkbox hack (`.nav-toggle-checkbox` + `:checked`) – nepřidávej JavaScript.
+- Plynulé typografie: vždy používej `clamp(min, preferovaná, max)` jako v existujícím kódu (např. `clamp(36px,6vw,72px)`). Nepoužívej fixní `px` velikosti pro nadpisy a text.
+- Mřížky (grid): pro responzivní layouty používej `grid-template-columns: repeat(auto-fit, minmax(...))` – viz `.services-grid`. Nepoužívej fixní počty sloupců bez media query.
+- Sekce `#conditions` má na mobilu jeden sloupec (`grid-template-columns: 1fr`), na desktopu dva – zachovej toto chování.
+- Kontejnery s `max-width` a `margin: 0 auto` centrují obsah – zachovej u nových sekcí.
+- Obrázky (pokud by se přidávaly) musí být `max-width: 100%; height: auto;`.
+- Po každé změně struktury zkontroluj, že se nic nerozbije na šířce `375px` (mobil) a `1280px` (desktop).
+
+## Přístupnost (nezrušovat)
+- Zachovej skip-link, `aria-label` u navigace, `focus-visible` styly a `@media (prefers-reduced-motion)`.
+- Obrázky a ornamenty mají `aria-hidden="true"`.
+
+## Jak bezpečně dělat běžné změny
+- Změna textu → uprav obsah mezi tagy v `index.html`.
+- Změna barvy → uprav hodnotu proměnné v `:root` ve `style.css`.
+- Přidání sekce → zkopíruj vzor existující sekce (např. `section-light` + `inner-wrap`) a vlož ji do `<main>`.
+- Přidání služby → zkopíruj celý blok `<div class="service-card">…</div>` v sekci `#services`.
+- Přidání položky do seznamu obtíží → přidej `<li>` do `.conditions-col` v sekci `#conditions`.
+- Vždy zachovej český jazyk, diakritiku a typografii.
